@@ -1,5 +1,5 @@
 # VÄLKOMMEN TILL MITT SLUTPROJEKT I PROGRAMMERING 2
-Här kommer du hitta
+På det här repot kommer du hitta
 * kod
 * Javadoc systembeskrivning
 * användarhandledning
