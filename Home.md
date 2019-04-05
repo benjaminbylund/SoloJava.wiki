@@ -1,1 +1,1 @@
-Welcome to the SoloJava wiki!
+VÄLKOMMEN TILL MITT SLUTPROJEKT I PROGRAMMERING 2
