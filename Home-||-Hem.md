@@ -13,7 +13,14 @@ Här kommer du hitta
 
 
 ###TODO
-- skapa kommunikationen med programmet och databasen
-
+* Skapa kommunikationen med programmet och databasen
+ * Gör så att man kan skriva ut det i terminalen enligt strukturen. 
+* Gör en Controller
+* Gör en Model 
+* Gör en View (gui) 
+  * Textruta
+  * Knapp
+  * Log
+   
 
 
