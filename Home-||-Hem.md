@@ -9,6 +9,9 @@ Här kommer du hitta
 * Vecka 14 
 * Det här har jag gjort idag
   * Länkat mitt gitrepo
+  * Börjat planera min TODO lista
+  * 
+
  
 
 
