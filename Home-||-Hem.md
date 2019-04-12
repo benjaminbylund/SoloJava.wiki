@@ -10,14 +10,25 @@ På det här repot kommer du hitta
 * Det här har jag gjort idag
   * Länkat mitt gitrepo
   * Börjat planera min TODO lista
-  * 
+ 
+* Vecka 15 
+* Det här har jag gjort idag
+  * Gjort klart kommunikationen med databasen så att jag kan hämta ord från den tabellen som jag vill.
+  * Började jobba på hur jag ska hämta all text och bestämde mig för att köra på 5 sql commandon istället för att göra 
+    hämta allt med en rad sql kod. 
+  
+ 
 
  
 
 
 ### TODO
-* Skapa kommunikationen med programmet och databasen
- * Gör så att man kan skriva ut det i terminalen enligt strukturen. 
+* Skapa kommunikationen med programmet och databasen - klar
+* Gör så att man kan skriva ut det i JOptionPane enligt strukturen. 
+  * Gör en metod av sql koden
+  * Randomisera id unikt på varje del
+
+
 * Gör en Controller
 * Gör en Model 
 * Gör en View (gui) 
