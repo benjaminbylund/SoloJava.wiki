@@ -16,7 +16,10 @@ På det här repot kommer du hitta
   * Gjort klart kommunikationen med databasen så att jag kan hämta ord från den tabellen som jag vill.
   * Började jobba på hur jag ska hämta all text och bestämde mig för att köra på 5 sql commandon istället för att göra 
     hämta allt med en rad sql kod. 
-  
+
+* Vecka 17
+* Det här har jag gjort idag
+ * Försöker skriva meningen i terminalen. 
  
 
  
