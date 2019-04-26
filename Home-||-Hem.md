@@ -19,10 +19,10 @@ På det här repot kommer du hitta
 
 * Vecka 17
 * Det här har jag gjort idag
- * Försöker skriva meningen i terminalen. 
- * Skapat Gui
- * Skapat Controller
- * Main
+ **  Försöker skriva meningen i terminalen. 
+ **  Skapat Gui
+ **  Skapat Controller
+ **  Skapat Main
 
  
 
