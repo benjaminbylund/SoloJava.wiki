@@ -24,31 +24,23 @@ På det här repot kommer du hitta
  *  Skapat Controller
  *  Skapat Main
 
-* Vecka 19
+* Vecka 18
 * Det här har jag gjort idag
  * Fixade så att jag kunde skriva ut meningen i terminalen.
  * Klarade av att skapa ett error där knappen inte ville prata med controllern 
  * Knappen "fixades" så att den nu skriver ut meningen i både textField och textArea.
  * När fixades gjordes så gjordes det även ett nytt GUI.
 
- 
+ *vecka 19
+* Det här har jag gjort idag
+ * 
 
  
 
 
 ### TODO
-* Skapa kommunikationen med programmet och databasen - klar
-* Gör så att man kan skriva ut det i JOptionPane enligt strukturen. 
-  * Gör en metod av sql koden
-  * Randomisera id unikt på varje del
-
-
-* Gör en Controller
-* Gör en Model 
-* Gör en View (gui) 
-  * Textruta
-  * Knapp
-  * Log
-   
+* Gör en metod av sql koden
+* Randomisera id unikt på varje del
+* Fixa gui så att loggen ligger under och skriver ut meningen utan radbrytning. 
 
 
