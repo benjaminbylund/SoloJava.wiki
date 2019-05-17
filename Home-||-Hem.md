@@ -31,7 +31,7 @@ På det här repot kommer du hitta
  * Knappen "fixades" så att den nu skriver ut meningen i både textField och textArea.
  * När fixades gjordes så gjordes det även ett nytt GUI.
 
-*vecka 19
+* Vecka 19
 * Det här har jag gjort idag
  * Fixade utseendet på gui 
 
