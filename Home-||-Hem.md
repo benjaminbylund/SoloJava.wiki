@@ -33,7 +33,7 @@ På det här repot kommer du hitta
 
  *vecka 19
 * Det här har jag gjort idag
- * 
+ * Fixade utseendet på gui 
 
  
 
