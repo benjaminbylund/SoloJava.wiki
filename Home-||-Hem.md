@@ -31,10 +31,13 @@ På det här repot kommer du hitta
  * Knappen "fixades" så att den nu skriver ut meningen i både textField och textArea.
  * När fixades gjordes så gjordes det även ett nytt GUI.
 
- *vecka 19
+*vecka 19
 * Det här har jag gjort idag
  * Fixade utseendet på gui 
 
+* Vecka 20 
+* Det här har jag gjort idag
+ * Fixade så att istället för att meningen skrivs med en \n så skrivs meningen ut som en mening.
  
 
 
